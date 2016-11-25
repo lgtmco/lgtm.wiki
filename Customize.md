@@ -13,7 +13,7 @@ approvals = 1
 pattern = "(?i)LGTM"
 ```
 
-Example pattern to match LGTM in a comment:
+Example pattern to match `LGTM` in a comment:
 
 ```
 pattern = "(?i)LGTM"
