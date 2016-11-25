@@ -1,4 +1,4 @@
-Place an .lgtm file in the root of your repository to customize your project’s approval process. Below is a list of available configuration parameters:
+Place an `.lgtm` file in the root of your repository to customize your project’s approval process. Below is a list of available configuration parameters:
 
 * `approvals` number of required approvals, defaults to 2
 * `pattern` regular expression used to match approvals, defaults to `(?i)LGTM`
@@ -6,7 +6,7 @@ Place an .lgtm file in the root of your repository to customize your project’s
 
 # Examples
 
-Example .lgtm configuration file:
+Example `.lgtm` configuration file:
 
 ```
 approvals = 1
@@ -19,19 +19,19 @@ Example pattern to match LGTM in a comment:
 pattern = "(?i)LGTM"
 ```
 
-Example pattern to match +1 in a comment:
+Example pattern to match `+1` in a comment:
 
 ```
 pattern = "(?i)\\+1"
 ```
 
-Example pattern to match :+1: emoji in a comment:
+Example pattern to match `:+1:` emoji in a comment:
 
 ```
 pattern = "(?i):\\+1:"
 ```
 
-Example pattern to match :shipit: in a comment:
+Example pattern to match `:shipit:` in a comment:
 
 ```
 pattern = "(?i):shipit:"
