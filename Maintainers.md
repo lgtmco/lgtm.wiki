@@ -45,3 +45,4 @@ Toml format inspired by the Docker project:
 ```
 
 You may prefer to maintain a single list of maintainers across all repositories in your organization. When no maintainers file is found the system will fallback to the maintainers team in your organization:
+
