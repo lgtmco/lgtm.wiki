@@ -1,5 +1,3 @@
-# Overview
-
 Get started by by installing and setting up your own instance and enabling your repositories via a simple on / off switch.
 
 When you enable your repository it is automatically configured to use protected branches. Protected branches prevent pull requests from being merged until required status checks are passing. LGTM will register itself as a required status check.
